@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fish World — Smart Fish Information Portal</title>
+<meta name="description" content="Explore 50+ fish species, ocean depth zones, an interactive fish quiz, and a living gallery of aquatic life at Fish World, the smart fish information portal.">
+<meta name="keywords" content="fish, fish species, aquarium fish, marine biology, ocean fish, fish facts">
+<link rel="canonical" href="index.html">
+<meta property="og:title" content="Fish World — Smart Fish Information Portal">
+<meta property="og:description" content="Dive into the world of fish: species, categories, gallery, and an interactive quiz.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader" aria-hidden="true"><div class="loader-fish">🐠</div><span class="loader-text">Diving in…</span></div>
+<div id="scroll-progress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">🐠</span>Fish World</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="species.html">Species</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="favorites.html">Favorites</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="favorites.html" class="icon-btn" aria-label="View favorites" style="position:relative;">
+        ♡<span id="fav-count-badge" style="position:absolute;top:-4px;right:-4px;background:var(--coral);color:#fff;font-size:0.6rem;width:16px;height:16px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+      </a>
+      <a href="login.html" class="btn btn-outline">Login</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="ocean-layer">
+    <div class="caustics"></div>
+    <div class="bubbles"></div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">50+ species · living archive</span>
+      <h1>Every fish has a<br><em>depth</em> to discover.</h1>
+      <p>Fish World is a smart information portal that maps the ocean's residents — from sunlit reefs to the crushing dark of the abyss — through data, imagery, and interactive learning.</p>
+      <div class="hero-actions">
+        <a href="species.html" class="btn btn-primary">Explore Species</a>
+        <a href="quiz.html" class="btn btn-outline">Take the Fish Quiz</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="num" data-count="50" data-suffix="+">0</div><div class="label">Species Catalogued</div></div>
+        <div class="hero-stat"><div class="num" data-count="6">0</div><div class="label">Ocean Categories</div></div>
+        <div class="hero-stat"><div class="num" data-count="4000" data-suffix="m">0</div><div class="label">Max Depth Mapped</div></div>
+      </div>
+    </div>
+    <div class="depth-gauge" aria-hidden="true">
+      <div class="depth-zones">
+        <span>Sunlight</span><span>Twilight</span><span>Midnight</span><span>Abyssal</span>
+      </div>
+      <div class="track"><div class="marker"></div></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll to descend</span><div class="line"></div></div>
+</header>
+
+<!-- ============ FEATURED FISH ============ -->
+<section id="featured">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured residents</span>
+      <h2>Meet a few faces from the deep</h2>
+      <p>A rotating sample of our catalogue — click any card for full biological detail, or tap the heart to save a favorite.</p>
+    </div>
+    <div class="grid grid-4" id="featured-fish-grid"></div>
+    <div style="text-align:center;margin-top:2.5rem;">
+      <a href="species.html" class="btn btn-outline">View Full Species Directory</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS STRIP ============ -->
+<section style="padding-block: 4rem; background: var(--deep);">
+  <div class="container">
+    <div class="stats-strip">
+      <div class="stat-box reveal"><div class="count" data-count="50" data-suffix="+">0</div><div class="stat-label">Fish Species</div></div>
+      <div class="stat-box reveal"><div class="count" data-count="6">0</div><div class="stat-label">Categories</div></div>
+      <div class="stat-box reveal"><div class="count" data-count="9">0</div><div class="stat-label">Endangered Tracked</div></div>
+      <div class="stat-box reveal"><div class="count" data-count="10000" data-suffix="+">0</div><div class="stat-label">Learners Reached</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LATEST DISCOVERIES ============ -->
+<section id="discoveries">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Field notes</span>
+      <h2>Latest discoveries &amp; ocean stories</h2>
+    </div>
+    <div class="grid grid-3" id="blog-grid">
+      <article class="glass-card blog-card reveal">
+        <img src="https://picsum.photos/seed/coelacanth-story/500/320" alt="Deep sea rock formation" loading="lazy">
+        <div class="body">
+          <span class="date">June 2026 · Deep Sea</span>
+          <h3>Why the Coelacanth is called a "living fossil"</h3>
+          <p style="font-size:0.88rem;">Thought extinct for 65 million years, this ancient lineage still patrols deep rocky slopes off East Africa today.</p>
+        </div>
+      </article>
+      <article class="glass-card blog-card reveal">
+        <img src="https://picsum.photos/seed/vaquita-story/500/320" alt="Gulf of California waters" loading="lazy">
+        <div class="body">
+          <span class="date">May 2026 · Conservation</span>
+          <h3>Inside the race to save the vaquita</h3>
+          <p style="font-size:0.88rem;">Fewer than 20 individuals remain in the wild — here's what conservationists are doing about it.</p>
+        </div>
+      </article>
+      <article class="glass-card blog-card reveal">
+        <img src="https://picsum.photos/seed/bioluminescence-story/500/320" alt="Dark ocean water" loading="lazy">
+        <div class="body">
+          <span class="date">April 2026 · Deep Sea</span>
+          <h3>How fish make their own light in the dark</h3>
+          <p style="font-size:0.88rem;">From anglerfish lures to dragonfish red beams, bioluminescence evolved independently dozens of times.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section style="background: var(--deep);">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">What learners say</span>
+      <h2>Trusted by classrooms &amp; aquarists</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="glass-card testimonial-card reveal">
+        <div class="quote-mark">"</div>
+        <p>My students use the species directory every week — the depth-zone framing finally made ocean layers click for them.</p>
+        <div class="testimonial-person"><div class="avatar">R</div><div><div class="name">Rina Alvarez</div><div class="role">Middle School Science Teacher</div></div></div>
+      </div>
+      <div class="glass-card testimonial-card reveal">
+        <div class="quote-mark">"</div>
+        <p>The favorites feature and quiz turned "just browsing" into an actual habit. My kids ask to play the fish quiz at dinner.</p>
+        <div class="testimonial-person"><div class="avatar">D</div><div><div class="name">David Chen</div><div class="role">Aquarium Hobbyist</div></div></div>
+      </div>
+      <div class="glass-card testimonial-card reveal">
+        <div class="quote-mark">"</div>
+        <p>Clean, fast, and genuinely well researched. It's rare to find a fish reference site that also feels this well designed.</p>
+        <div class="testimonial-person"><div class="avatar">M</div><div><div class="name">Maya Osei</div><div class="role">Marine Biology Student</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section>
+  <div class="container">
+    <div class="glass-card reveal" style="text-align:center; padding: 4rem 2rem;">
+      <h2 style="margin-bottom:1rem;">Ready to test your fish knowledge?</h2>
+      <p style="max-width:520px;margin-inline:auto;margin-bottom:2rem;">Ten questions, real explanations, and a score you can beat next time.</p>
+      <a href="quiz.html" class="btn btn-primary">Start the Quiz</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">🐠</span>Fish World</a>
+        <p>A smart, ocean-deep information portal for fish lovers, students, and marine explorers everywhere.</p>
+        <div class="social-row">
+          <a href="#" class="icon-btn" aria-label="Facebook">📘</a>
+          <a href="#" class="icon-btn" aria-label="Twitter">🐦</a>
+          <a href="#" class="icon-btn" aria-label="Instagram">📷</a>
+          <a href="#" class="icon-btn" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Fish</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="species.html">Species Directory</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="quiz.html">Fish Quiz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p style="font-size:0.85rem;">Get new species drops &amp; ocean news monthly.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Fish World. All rights reserved.</span>
+      <span>Made with 💙 for ocean explorers.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<div id="species-modal"><div class="glass-card modal-card" id="modal-content" style="position:relative;"></div></div>
+
+<script src="js/species_data.js"></script>
+<script src="js/quiz_data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fish Categories — Fish World</title>
+<meta name="description" content="Browse fish by category: freshwater, saltwater, aquarium, tropical, deep sea, and endangered species.">
+<link rel="canonical" href="categories.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader" aria-hidden="true"><div class="loader-fish">🐠</div><span class="loader-text">Diving in…</span></div>
+<div id="scroll-progress"></div>
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark">🐠</span>Fish World</a>
+    <ul class="nav-links">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="about.html" >About</a></li>
+      <li><a href="categories.html" class="active">Categories</a></li>
+      <li><a href="species.html" >Species</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="quiz.html" >Quiz</a></li>
+      <li><a href="favorites.html" >Favorites</a></li>
+      <li><a href="contact.html" >Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="favorites.html" class="icon-btn" aria-label="View favorites" style="position:relative;">
+        ♡<span id="fav-count-badge" style="position:absolute;top:-4px;right:-4px;background:var(--coral);color:#fff;font-size:0.6rem;width:16px;height:16px;border-radius:50%;display:none;align-items:center;justify-content:center;">0</span>
+      </a>
+      <a href="login.html" class="btn btn-outline">Login</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+
+<header class="page-header">
+  <div class="container">
+    <span class="eyebrow">Six ways to explore</span>
+    <h1>Fish Categories</h1>
+    <p>Every species in Fish World is sorted into one of six categories. Pick one to jump straight to its filtered directory.</p>
+    <div class="breadcrumb">Home <span>/</span> Categories</div>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="grid grid-3">
+      <div class="glass-card category-card reveal" data-cat="freshwater">
+      <div class="icon-wrap">🏞️</div>
+      <h3>Freshwater Fish</h3>
+      <p style="font-size:0.9rem;">Rivers, lakes, and streams — home to carp, catfish, and the mighty arapaima.</p>
+      <span class="count">Loading…</span>
+    </div>
+<div class="glass-card category-card reveal" data-cat="saltwater">
+      <div class="icon-wrap">🌊</div>
+      <h3>Saltwater Fish</h3>
+      <p style="font-size:0.9rem;">Open ocean and coastal species, from tuna to the great white shark.</p>
+      <span class="count">Loading…</span>
+    </div>
+<div class="glass-card category-card reveal" data-cat="aquarium">
+      <div class="icon-wrap">🪸</div>
+      <h3>Aquarium Fish</h3>
+      <p style="font-size:0.9rem;">Popular tank species prized for color, behavior, and ease of care.</p>
+      <span class="count">Loading…</span>
+    </div>
+<div class="glass-card category-card reveal" data-cat="tropical">
+      <div class="icon-wrap">🌴</div>
+      <h3>Tropical Fish</h3>
+      <p style="font-size:0.9rem;">Warm reef dwellers known for vivid patterns and coral-reef partnerships.</p>
+      <span class="count">Loading…</span>
+    </div>
+<div class="glass-card category-card reveal" data-cat="deepsea">
+      <div class="icon-wrap">🌑</div>
+      <h3>Deep Sea Fish</h3>
+      <p style="font-size:0.9rem;">Bizarre, bioluminescent life adapted to total darkness and crushing pressure.</p>
+      <span class="count">Loading…</span>
+    </div>
+<div class="glass-card category-card reveal" data-cat="endangered">
+      <div class="icon-wrap">🛡️</div>
+      <h3>Endangered Fish</h3>
+      <p style="font-size:0.9rem;">Species facing serious population decline and active conservation efforts.</p>
+      <span class="count">Loading…</span>
+    </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--deep);">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why categorize?</span>
+      <h2>Categories reflect real biology, not just labels</h2>
+      <p style="max-width:600px;margin-inline:auto;">Salinity tolerance, light exposure, and pressure shape everything about how a fish looks, hunts, and survives — that's why we group species this way instead of alphabetically.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-mark">🐠</span>Fish World</a>
+        <p>A smart, ocean-deep information portal for fish lovers, students, and marine explorers everywhere.</p>
+        <div class="social-row">
+          <a href="#" class="icon-btn" aria-label="Facebook">📘</a>
+          <a href="#" class="icon-btn" aria-label="Twitter">🐦</a>
+          <a href="#" class="icon-btn" aria-label="Instagram">📷</a>
+          <a href="#" class="icon-btn" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Fish</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="species.html">Species Directory</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+          <li><a href="quiz.html">Fish Quiz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p style="font-size:0.85rem;">Get new species drops &amp; ocean news monthly.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Fish World. All rights reserved.</span>
+      <span>Made with 💙 for ocean explorers.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+<div id="species-modal"><div class="glass-card modal-card" id="modal-content" style="position:relative;"></div></div>
+
+<script src="js/species_data.js"></script>
+<script src="js/quiz_data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
